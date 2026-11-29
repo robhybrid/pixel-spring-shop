@@ -1,0 +1,281 @@
+{
+  "updated_at": "2026-11-29T23:40:00Z",
+  "updated_note": "Refresh after ~2 week gap. Brave removed again; Northern.tech and 1Password (Intigriti) are fresh paid leads. Prefer web/API/source over hardware/Solidity unless skills match.",
+  "candidates": [
+    {
+      "id": "northerntech",
+      "name": "Northern.tech",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/northerntechhq",
+      "priority": 1,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "check policy",
+      "fit": "high",
+      "skills": ["source-review", "c", "device-mgmt", "ota"],
+      "why": "New paying program (~Nov 25): CFEngine + Mender source/executables. Code-review path fits Pixel Spring engineering profile better than crowded public web apps.",
+      "fresh_assets": [
+        "https://github.com/cfengine/core",
+        "CFEngine Enterprise",
+        "https://github.com/mendersoftware/mender"
+      ],
+      "risks": ["Read policy carefully for Enterprise vs open-source boundaries"]
+    },
+    {
+      "id": "1password-intigriti",
+      "name": "1Password Bug Bounty Program",
+      "platform": "intigriti",
+      "url": "https://www.intigriti.com/",
+      "priority": 2,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "~$30k ceiling (tracker)",
+      "fit": "high",
+      "skills": ["web", "auth", "browser-extension", "secrets"],
+      "why": "Fresh Intigriti listing (~mid Nov). H1 Enterprise Password Manager listing was removed earlier — use Intigriti as the live paid path. Confirm current scope on Intigriti before testing.",
+      "fresh_assets": [],
+      "risks": ["Verify program slug/scope on Intigriti; do not use the old H1 EPM URL"]
+    },
+    {
+      "id": "shopify",
+      "name": "Shopify",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/shopify",
+      "priority": 3,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "established criticals",
+      "fit": "high",
+      "skills": ["web", "api", "auth", "commerce"],
+      "why": "Still the strongest evergreen web surface from the Nov loop: Shop Minis, Sidekick, *.shopifysvc.com, shop.com, help.shop.app. Crowded but fresh assets age well.",
+      "fresh_assets": [
+        "Shop Minis",
+        "Sidekick",
+        "*.shopifysvc.com",
+        "shop.com",
+        "help.shop.app"
+      ],
+      "risks": ["High duplicate rate on classic issues; Authentication & ATO category was narrowed"]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "platform": "bugcrowd",
+      "url": "https://bugcrowd.com/engagements/openai",
+      "priority": 4,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "up to ~$30k+ with quality/loyalty bonuses on H1 side historically",
+      "fit": "high",
+      "skills": ["web", "api", "auth", "ai-product"],
+      "why": "Raised rewards in early Nov; chatgpt.com/dots/ still a relatively new surface. Very competitive.",
+      "fresh_assets": [
+        "https://chatgpt.com/dots/"
+      ],
+      "risks": ["Extremely crowded; expect duplicates"]
+    },
+    {
+      "id": "mattermost",
+      "name": "Mattermost Public",
+      "platform": "bugcrowd",
+      "url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
+      "priority": 5,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "~$2k",
+      "fit": "high",
+      "skills": ["source-review", "go", "plugins", "github-ops"],
+      "why": "Recent plugin source adds (channel-export, metrics). Lower pay, better signal-to-noise for a first valid report.",
+      "fresh_assets": [
+        "https://github.com/mattermost/mattermost-plugin-channel-export",
+        "https://github.com/mattermost/mattermost-plugin-metrics"
+      ],
+      "risks": ["Lower ceiling"]
+    },
+    {
+      "id": "nubank",
+      "name": "Nubank Brasil",
+      "platform": "bugcrowd",
+      "url": "https://bugcrowd.com/engagements/nubank",
+      "priority": 6,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "~$4k",
+      "fit": "medium",
+      "skills": ["web", "api", "mobile", "fintech"],
+      "why": "Fresh wildcard *nubank.world (~Nov 26). Fintech auth/IDOR patterns.",
+      "fresh_assets": [
+        "*nubank.world"
+      ],
+      "risks": ["Jurisdiction / KYC rules; read brief"]
+    },
+    {
+      "id": "cloudflare-boringtun",
+      "name": "Cloudflare (boringtun source)",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/cloudflare",
+      "priority": 7,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "primary target table",
+      "fit": "high",
+      "skills": ["source-review", "rust", "vpn", "crypto-primitives"],
+      "why": "boringtun GitHub asset added in mid-Nov — source review lane vs spraying Cloudflare web.",
+      "fresh_assets": [
+        "https://github.com/cloudflare/boringtun"
+      ],
+      "risks": ["Specialized; confirm asset still bounty-eligible"]
+    },
+    {
+      "id": "opensea-mcp",
+      "name": "OpenSea (MCP surface)",
+      "platform": "bugcrowd",
+      "url": "https://bugcrowd.com/engagements/opensea",
+      "priority": 8,
+      "status": "watching",
+      "pays": true,
+      "max_bounty_hint": "program advertises up to $3M (tracker); MCP is a new slice",
+      "fit": "medium",
+      "skills": ["api", "mcp", "web3", "auth"],
+      "why": "Added mcp.opensea.io MCP/SSE endpoints (~Nov 19). High ceiling if you do API/auth on new agent surfaces.",
+      "fresh_assets": [
+        "https://mcp.opensea.io/mcp",
+        "http://mcp.opensea.io/sse"
+      ],
+      "risks": ["Web3-adjacent; confirm safe harbor and out-of-scope rules"]
+    },
+    {
+      "id": "lightspeed",
+      "name": "Lightspeed Hospitality / Retail",
+      "platform": "bugcrowd",
+      "url": "https://bugcrowd.com/engagements/lightspeed-hospitality",
+      "priority": 9,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "~$7.5k",
+      "fit": "medium",
+      "skills": ["web", "api", "pos", "retail"],
+      "why": "Both Hospitality and Retail programs expanded scope ~Nov 23 (assets redacted in public feeds — pull live brief).",
+      "fresh_assets": [],
+      "risks": ["Need live Bugcrowd brief for actual hosts"]
+    },
+    {
+      "id": "khealth",
+      "name": "KHealth",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/khealth",
+      "priority": 10,
+      "status": "ready",
+      "pays": true,
+      "max_bounty_hint": "check policy",
+      "fit": "medium",
+      "skills": ["web", "healthcare", "auth"],
+      "why": "New partner wildcards/hosts (~Nov 25) including uvahealthpcod / atlantichealthvirtualcare / pennmedicine k-test.",
+      "fresh_assets": [
+        "*.uvahealthpcod.org",
+        "*.atlantichealthvirtualcare.org",
+        "pennmedicine.k-test.connect-visit.com"
+      ],
+      "risks": ["PHI handling — no accessing real patient data; follow program rules strictly"]
+    },
+    {
+      "id": "meesho",
+      "name": "Meesho",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/meesho_bbp",
+      "priority": 11,
+      "status": "watching",
+      "pays": true,
+      "max_bounty_hint": "check policy",
+      "fit": "medium",
+      "skills": ["web", "mobile", "logistics"],
+      "why": "Valmo / grocery-supplier surfaces added mid-Nov.",
+      "fresh_assets": [
+        "grocery-supplier.meesho.com",
+        "console.valmo.in",
+        "com.valmo.rider",
+        "com.valmo.ops"
+      ],
+      "risks": ["Aging; re-verify still in scope"]
+    },
+    {
+      "id": "boursobank",
+      "name": "BoursoBank",
+      "platform": "yeswehack",
+      "url": "https://yeswehack.com/programs",
+      "priority": 12,
+      "status": "watching",
+      "pays": true,
+      "max_bounty_hint": "~$3k",
+      "fit": "medium",
+      "skills": ["web", "fintech"],
+      "why": "New YesWeHack program mid-Nov; smaller EU bank surface.",
+      "fresh_assets": [],
+      "risks": ["Lower ceiling; EU banking rules"]
+    },
+    {
+      "id": "unico",
+      "name": "Unico IDtech",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/unico_idtech",
+      "priority": 13,
+      "status": "watching",
+      "pays": true,
+      "max_bounty_hint": "high criticals historically",
+      "fit": "medium",
+      "skills": ["auth", "identity", "api"],
+      "why": "Still pays, but late-Nov scope removals dropped many unico.io / uat hosts. Only work remaining listed assets.",
+      "fresh_assets": [],
+      "risks": ["Scope shrinking — re-read policy before any work"]
+    },
+    {
+      "id": "vinted",
+      "name": "Vinted",
+      "platform": "bugcrowd",
+      "url": "https://bugcrowd.com/engagements/vinted-uab-mbb",
+      "priority": 14,
+      "status": "watching",
+      "pays": true,
+      "max_bounty_hint": "~$8k",
+      "fit": "medium",
+      "skills": ["web", "api", "integrations"],
+      "why": "Integration hosts added mid-Nov; still relevant if not saturated.",
+      "fresh_assets": [
+        "aim-marketplace.vinted.com",
+        "*.integrations.vintedgo.com",
+        "gemstash-integrations.vintedgo.com"
+      ],
+      "risks": ["Two weeks old — check for duplicates / still in scope"]
+    },
+    {
+      "id": "brave",
+      "name": "Brave Software",
+      "platform": "hackerone",
+      "url": "https://hackerone.com/brave",
+      "priority": 90,
+      "status": "skip",
+      "pays": true,
+      "max_bounty_hint": "n/a while removed",
+      "fit": "high",
+      "skills": ["browser", "source-review"],
+      "why": "Re-listed then removed again (~Nov 26). Unstable — do not start until it is stably public again.",
+      "fresh_assets": [],
+      "risks": ["Listing churn"]
+    },
+    {
+      "id": "lido-lend",
+      "name": "Lido Lend",
+      "platform": "immunefi",
+      "url": "https://immunefi.com/",
+      "priority": 91,
+      "status": "skip",
+      "pays": true,
+      "max_bounty_hint": "up to $2M (tracker)",
+      "fit": "low",
+      "skills": ["solidity", "defi"],
+      "why": "Huge ceiling but Solidity/DeFi-only. Skip unless you hunt smart contracts.",
+      "fresh_assets": [],
+      "risks": ["Wrong skill fit for default Pixel Spring queue"]
+    }
+  ]
+}

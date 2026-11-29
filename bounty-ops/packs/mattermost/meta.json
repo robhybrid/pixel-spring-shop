@@ -1,0 +1,10 @@
+{
+  "id": "mattermost",
+  "name": "Mattermost Public",
+  "platform": "bugcrowd",
+  "url": "https://bugcrowd.com/engagements/mattermost-mbb-public",
+  "priority": 5,
+  "fit": "high",
+  "status": "ready",
+  "created": "2026-11-29"
+}

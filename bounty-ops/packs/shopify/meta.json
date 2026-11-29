@@ -1,0 +1,10 @@
+{
+  "id": "shopify",
+  "name": "Shopify",
+  "platform": "hackerone",
+  "url": "https://hackerone.com/shopify",
+  "priority": 3,
+  "fit": "high",
+  "status": "ready",
+  "created": "2026-11-29"
+}

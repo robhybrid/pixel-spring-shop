@@ -1,0 +1,10 @@
+{
+  "id": "northerntech",
+  "name": "Northern.tech",
+  "platform": "hackerone",
+  "url": "https://hackerone.com/northerntechhq",
+  "priority": 1,
+  "fit": "high",
+  "status": "ready",
+  "created": "2026-11-29"
+}
